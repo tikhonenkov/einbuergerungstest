@@ -1,0 +1,143 @@
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1d2735;background:#f4f6fa;font-synthesis:none}*{box-sizing:border-box}body{margin:0}button{font:inherit;cursor:pointer}button:disabled{cursor:default}.shell{max-width:820px;margin:0 auto;padding:24px 18px 48px}header{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;align-items:center;gap:12px}.flag{font-size:35px}.brand strong{display:block;font-size:19px}.brand small{display:block;color:#718096;margin-top:3px}.switch{background:#e7ebf2;padding:4px;display:flex;border-radius:12px}.switch button{border:0;background:transparent;border-radius:9px;padding:9px 16px;font-weight:700;color:#6c788b}.switch button.active{background:white;color:#174f9b;box-shadow:0 1px 5px #0002}.hero{padding:42px 0 27px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#3972b4}.hero h1{font-size:clamp(26px,5vw,38px);line-height:1.18;margin:12px 0}.hero p{color:#68778c;margin:0}.panel{background:white;border:1px solid #e1e7f0;box-shadow:0 12px 40px #1c3b6810;border-radius:20px;padding:clamp(20px,4vw,34px)}.stats{display:flex;justify-content:space-between;font-size:14px;color:#69768a}.stats b{color:#26344a}.progress{height:7px;background:#edf0f5;border-radius:20px;overflow:hidden;margin:17px 0 30px}.progress div{height:100%;background:#efb843;border-radius:20px;transition:width .2s}.panel h2{font-size:clamp(19px,3.8vw,25px);line-height:1.45;margin:0}.options{display:grid;gap:12px}.option{width:100%;display:flex;align-items:center;gap:14px;text-align:left;background:white;border:1.5px solid #dce3ee;border-radius:12px;padding:15px;color:#243246;line-height:1.45}.option:not(:disabled):hover{border-color:#7fa6dc;background:#f6faff}.letter{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:9px;background:#edf2f8;font-weight:700;color:#55708d}.option.good{border-color:#30a46c;background:#ecfbf2}.option.good .letter{background:#cef3df;color:#157347}.option.bad{border-color:#e26868;background:#fff0f0}.option.bad .letter{background:#ffd7d7;color:#b62d2d}.mark{margin-left:auto;font-size:22px}.good .mark{color:#159454}.bad .mark{color:#c73a3a}.feedback{margin-top:17px;padding:14px;border-radius:10px;font-weight:600}.feedback.success{background:#eaf9f0;color:#167447}.feedback.error{background:#fff1f1;color:#b33232}.actions{display:flex;justify-content:space-between;gap:12px;margin-top:28px}.actions button{border-radius:10px;padding:12px 22px;font-weight:700}.secondary{border:1px solid #dce3ed;background:white;color:#42546c}.secondary:disabled{opacity:.4}.primary{border:0;background:#245eae;color:white}.primary:hover{background:#194c94}footer{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:24px;color:#788497;font-size:13px}footer button{background:none;border:0;color:#3b6da7;white-space:nowrap}@media(max-width:540px){.shell{padding:16px 12px 36px}.brand strong{font-size:16px}.hero{padding:32px 4px 24px}.panel{border-radius:16px}.option{padding:12px;gap:10px}footer{flex-direction:column;align-items:flex-start}}
+
+.question-language {
+  display: flex;
+  justify-content: flex-end;
+  margin: 8px 0 12px;
+}
+
+.question-language button {
+  min-height: 44px;
+}
+
+.catalog-scope {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 16px;
+  color: #42546c;
+  font-size: 14px;
+}
+
+.catalog-scope select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 7px 28px 7px 10px;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  background: white;
+  color: #243246;
+  font: inherit;
+}
+
+.panel h2:focus { outline: none; }
+
+.question-state {
+  margin: 0 0 5px;
+  color: #586980;
+  font-size: 14px;
+}
+
+.question-image { margin: 0 0 16px; }
+.question-image img {
+  display: block;
+  max-width: 100%;
+  max-height: 420px;
+  margin: auto;
+  object-fit: contain;
+}
+.question-image figcaption {
+  margin-top: 5px;
+  color: #586980;
+  font-size: 12px;
+  text-align: center;
+}
+
+.primary:disabled { opacity: .5; }
+
+.result-score {
+  display: grid;
+  gap: 4px;
+  margin: 8px 0 12px;
+}
+.result-score strong {
+  color: #174f9b;
+  font-size: clamp(32px, 9vw, 54px);
+  line-height: 1.1;
+}
+.result-detail { margin: 0; color: #586980; }
+.sources { display: grid; gap: 4px; }
+.sources a { color: #365d8c; }
+
+.mode-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+
+.mode-switch button {
+  min-height: 44px;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-weight: 700;
+}
+
+.mode-switch button[aria-pressed="true"],
+.option.selected {
+  border-color: #245eae;
+  background: #eaf3ff;
+  color: #174f9b;
+}
+
+.actions { align-items: flex-start; }
+
+.actions.question-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 10rem));
+  align-items: stretch;
+  gap: 20px 12px;
+}
+
+.question-actions button {
+  min-height: 48px;
+  padding-inline: 8px;
+  overflow-wrap: anywhere;
+}
+
+.actions .reset-button {
+  border: 1px solid #ca9c99;
+  background: #fff3f1;
+  color: #973a34;
+}
+
+.reset-button:disabled { opacity: .55; }
+
+.exam-time { font-variant-numeric: tabular-nums; }
+.exam-answered { margin-top: 5px; color: #69768a; font-size: 14px; }
+.panel .exam-question { margin-bottom: 16px; }
+
+.exam-review { margin-top: 20px; }
+
+.exam-review summary {
+  min-height: 44px;
+  padding: 11px 14px;
+  border: 1px solid #b9cde7;
+  border-radius: 10px;
+  background: #f2f7ff;
+  color: #174f9b;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.review-list { margin: 16px 0 0; padding: 0; list-style: none; }
+.review-item + .review-item { margin-top: 20px; padding-top: 20px; border-top: 1px solid #e1e7f0; }
+.review-item h3 { margin: 0 0 12px; font-size: 1rem; line-height: 1.45; }
+.review-answers { display: grid; gap: 8px; margin: 0; }
+.review-answers > div { padding: 10px 12px; border-radius: 8px; }
+.review-answers dt { margin-bottom: 4px; font-weight: 700; }
+.review-answers dd { margin: 0; }
+.review-wrong { background: #fff1f1; color: #8a3131; }
+.review-skipped { background: #edf1f6; color: #42546c; }
+.review-correct { background: #eaf9f0; color: #14623c; }
